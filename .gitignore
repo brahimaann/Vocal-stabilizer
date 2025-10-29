@@ -1,0 +1,14 @@
+# Build / IDE
+build/
+cmake-build-*/
+*.sln
+*.vcxproj*
+.vscode/
+.idea/
+.DS_Store
+*.user
+*.opendb
+# Python
+prototypes/py-spectrum/.venv/
+__pycache__/
+*.pyc

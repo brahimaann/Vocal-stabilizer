@@ -1,0 +1,54 @@
+{
+  "modes": {
+    "beginner": {
+      "controls": {
+        "input": "Turn up until average RMS is around -12 dBFS.",
+        "compress": "Aim for 2–4 dB of gain reduction on peaks.",
+        "deess": "If 's' and 't' are harsh, pull threshold down.",
+        "output": "Match perceived loudness to bypass."
+      },
+      "recipes": [
+        {
+          "name": "Podcast Clean",
+          "steps": [
+            "HPF 80 Hz",
+            "Comp gentle",
+            "De‑Ess light"
+          ]
+        },
+        {
+          "name": "Vlog Punch",
+          "steps": [
+            "HPF 100 Hz",
+            "Comp 4:1",
+            "Output +1 dB"
+          ]
+        }
+      ]
+    },
+    "pro": {
+      "controls": {
+        "hpf": "Sweep from 60–120 Hz to remove rumble.",
+        "ratio": "2:1 to 4:1 for natural vocals.",
+        "attack": "10–30 ms preserves transients; shorter clamps.",
+        "release": "80–200 ms; time it with syllables.",
+        "sibilant_band": "Start around 5–8 kHz, solo to find the harsh band.",
+        "lookahead": "Adds latency; use only if needed."
+      },
+      "recipes": [
+        {
+          "name": "Sibilant Fix",
+          "steps": [
+            "Band 6–8 kHz",
+            "Threshold until smooth",
+            "Mix 30–50%"
+          ]
+        }
+      ]
+    }
+  },
+  "tooltips": {
+    "RMS": "Root‑Mean‑Square level. Aim for consistent mid‑teens dBFS.",
+    "GR": "Gain Reduction. How much the compressor is reducing the signal."
+  }
+}
